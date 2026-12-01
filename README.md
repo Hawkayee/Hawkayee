@@ -1,21 +1,19 @@
-# Ranjith K
+![Ranjith K — Backend Engineering and Applied AI](https://raw.githubusercontent.com/Hawkayee/Hawkayee/main/assets/profile-header.svg)
 
-**Backend engineering & applied AI** · B.Tech Computer Science and Engineering (IoT), VIT Vellore
+I'm a final-year Computer Science and Engineering (IoT) student at VIT Vellore. I build backend services in Java and search applications in Python. My recent projects explore how software behaves when two people book the same seat or ask the same question in different words.
 
-I build search tools in Python and backend services in Java. Two questions behind my recent work: can a search engine reuse a result when someone rephrases a query? And what happens when two customers try to book the same seat?
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/ranjith-kathirvel-rk/)
 
-[Connect on LinkedIn](https://www.linkedin.com/in/ranjith-kathirvel-rk/)
+## Featured work
 
-## Selected projects
+### [Event Ticket Booking System ↗](https://github.com/Hawkayee/TicketBookingSystem)
 
-### [Semantic Search Cache](https://github.com/Hawkayee/Trademarkia_Project)
+Two customers can click the same seat before either sees the other's selection. I used PostgreSQL row locks to let one customer hold the seat during checkout. If the hold expires, the seat becomes available again. The React seat map receives availability updates through server-sent events.
 
-A search API for the 20 Newsgroups dataset. I built a cache that compares the meaning of incoming queries with earlier ones, so a differently worded search can reuse an existing result. The project combines sentence embeddings, FAISS vector search and Gaussian mixture clustering.
+**Built with** `Java` · `Spring Boot` · `PostgreSQL` · `RabbitMQ` · `React`
 
-`Python` · `FastAPI` · `SentenceTransformers` · `FAISS` · `Docker`
+### [Semantic Search Cache ↗](https://github.com/Hawkayee/Trademarkia_Project)
 
-### [Event Ticket Booking System](https://github.com/Hawkayee/TicketBookingSystem)
+I built a search API for the 20 Newsgroups collection with a cache that recognizes similar questions. It compares sentence embeddings to decide whether to reuse an earlier result. When a query needs a fresh search, FAISS retrieves relevant documents from the collection.
 
-An event booking app with a live seat map. When two customers select the same seat, PostgreSQL row locks protect the reservation. Temporary holds expire if checkout is abandoned, and server-sent events update availability for other customers.
-
-`Java` · `Spring Boot` · `PostgreSQL` · `RabbitMQ` · `React`
+**Built with** `Python` · `FastAPI` · `SentenceTransformers` · `FAISS` · `Docker`
