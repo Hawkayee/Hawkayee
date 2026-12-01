@@ -16,4 +16,6 @@ Two customers can click the same seat before either sees the other's selection. 
 
 I built a search API for the 20 Newsgroups collection with a cache that recognizes similar questions. It compares sentence embeddings to decide whether to reuse an earlier result. When a query needs a fresh search, FAISS retrieves relevant documents from the collection.
 
+**[Try the Semantic Search demo ↗](https://hawkayee-semantic-search.streamlit.app/)**
+
 **Built with** `Python` · `FastAPI` · `SentenceTransformers` · `FAISS` · `Docker`
